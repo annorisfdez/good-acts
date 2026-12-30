@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/good-acts/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annoris.github.io%2Fgood-acts-FFFF50?style=for-the-badge&labelColor=000000" alt="Launch Good Acts" />
+  <a href="https://annorisfdez.github.io/good-acts/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annorisfdez.github.io%2Fgood-acts-FFFF50?style=for-the-badge&labelColor=000000" alt="Launch Good Acts" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/good-acts/">
+  <a href="https://annorisfdez.github.io/good-acts/">
     <img src="good-acts-demo.gif" alt="Good Acts animated walkthrough preview" width="100%" />
   </a>
 </p>
@@ -70,7 +70,7 @@
 ## Run Locally
 
 ```bash
-git clone https://github.com/annoris/good-acts.git
+git clone https://github.com/annorisfdez/good-acts.git
 cd good-acts
 bun run dev
 ```
@@ -78,5 +78,5 @@ bun run dev
 ---
 
 <p align="center">
-  <strong>Good Acts</strong> · <a href="https://github.com/annoris/good-acts">GitHub Repository</a> · <a href="https://annoris.github.io/good-acts/">Live Demo</a>
+  <strong>Good Acts</strong> · <a href="https://github.com/annorisfdez/good-acts">GitHub Repository</a> · <a href="https://annorisfdez.github.io/good-acts/">Live Demo</a>
 </p>
